@@ -10,8 +10,8 @@ from fastapi.responses import HTMLResponse
 app = FastAPI(title="Text Summarizer APP", description="text Summarization using T5", version="1.0")
 
 #model and tokenizer
-model = T5ForConditionalGeneration.from_pretrained("./saved_summary_model")
-tokenizer = T5Tokenizer.from_pretrained("./saved_summary_model")
+model = T5ForConditionalGeneration.from_pretrained("t5-small")
+tokenizer = T5Tokenizer.from_pretrained("t5-small")
 
 #device
 if torch.backends.mps.is_available():
